@@ -6,8 +6,41 @@
     <description>Recent content in 👤 Personal on Nachiket Namjoshi</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 07 Nov 2026 18:22:50 +0530</lastBuildDate>
+    <lastBuildDate>Sun, 15 Nov 2026 14:54:47 +0530</lastBuildDate>
     <atom:link href="https://nachiketn.xyz/tags/-personal/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>It Sounded Fine</title>
+      <link>https://nachiketn.xyz/blogs/it-sounded-fine/</link>
+      <pubDate>Sun, 15 Nov 2026 14:54:47 +0530</pubDate>
+      <guid>https://nachiketn.xyz/blogs/it-sounded-fine/</guid>
+      <description>I kept saying yes to my AI assistant at work because its replies sounded fine. The mistake that slipped through wasn&amp;#39;t in its replies, it was a gap in my own request that I couldn&amp;#39;t see.</description>
+      <content:encoded><![CDATA[<p>We have all ticked the box that says &ldquo;I have read and agree to the terms and conditions.&rdquo; Almost nobody reads them. Reading would take an hour. The page looks normal. Everyone else ticks it too. The check costs nothing, so we trust it.</p>
+<p>This week I found my own version of that box.</p>
+<p>At work I use an AI assistant for a lot of small jobs. It looks up where a piece of work stands. It writes messages to my colleagues. It writes notes for them. Its replies are long. Every step comes with a paragraph about what it will do next and why.</p>
+<p>Before AI, I used to read everything. And not everything took this much effort to read. This week I mostly didn&rsquo;t. I read a few words from each line, made up my mind, and said yes. The more I read, the more tired my head got. It all sounded fine. The steps looked fine. So I kept saying yes.</p>
+<p>My box was one question: <em>does this sound like what I meant?</em></p>
+<p>This isn&rsquo;t new for me. I once wrote about how <a href="/blogs/what-i-dont-keep-in-the-house/">people say yes to almost every prompt their AI shows them</a>. I&rsquo;m one of them.</p>
+<h2 id="the-list-that-came-out-short">The List That Came Out Short</h2>
+<p>On Monday a colleague handed out some testing work. I asked my assistant to list the work where I am a tester.</p>
+<p>It listed the work that had my name in the tester box. But I meant the work I had been testing. I had also tested a few other pieces of work and written up the results. My name just wasn&rsquo;t in the tester box on those.</p>
+<p>I said yes to that step without noticing. Everything after it was built on top of it. The list came out short. When it told me I was a tester on just one piece of work, I knew something was off. The message it wrote to my colleague left those pieces out. At one point it was answering a question I hadn&rsquo;t asked. No single step looked wrong. One wrong yes carried all the way through.</p>
+<h2 id="saying-less-than-we-mean">Saying Less Than We Mean</h2>
+<p>Later I went back over it. My first thought was: what other meaning could &ldquo;list the work where I am a tester&rdquo; have? I couldn&rsquo;t see one until someone pointed it out.</p>
+<p>Most of what we mean, we never say. <a href="https://plato.stanford.edu/entries/implicature/">The philosopher Paul Grice wrote about this</a>. Think of any family meal. Someone asks, &ldquo;Can you pass the salt?&rdquo; Nobody answers &ldquo;Yes, I can&rdquo; and goes on eating. Everyone knows it&rsquo;s a request. Talking only works because both sides fill the gap the same way.</p>
+<p>My sentence had a gap too. The unsaid part was &ldquo;the ones I&rsquo;ve been working on.&rdquo; Someone who knew what I&rsquo;d been working on might have filled that in. My assistant had no way to know which meaning I had in mind. It took my words at face value, and that was a fair reading. I&rsquo;ve <a href="/blogs/the-part-nobody-wrote-down/">written before</a> about how my tools miss the things nobody ever wrote down. This was the same thing, in one sentence. And I couldn&rsquo;t see the gap, because I already knew what went in it.</p>
+<p>I&rsquo;d said too little. Then I skimmed its long replies for what I expected to see, and that&rsquo;s what I saw.</p>
+<h2 id="why-i-still-skim">Why I Still Skim</h2>
+<p>It isn&rsquo;t only AI replies that get skimmed. The same week, I sent someone a sample command my assistant had written. It had blanks marked like <code>&lt;ID&gt;</code>, with a note saying what to fill in. It looked ready to run, so it was run as it was, blanks and all. When the error came back, I didn&rsquo;t read it either. I passed it straight to my assistant, and it spotted the blank.</p>
+<p>I don&rsquo;t want to make this bigger than it is. When I noticed the short list, I corrected it. After that it gave me the right answers. Not everything needs extreme measures.</p>
+<p><a href="https://www.seangoedecke.com/how-to-protect-yourself-from-workslop/">Sean Goedecke argues</a> that skimming makes sense when something takes seconds to write and minutes to read. If I read every line of every reply, I would be slower than doing the work myself. Most of my yeses were fine.</p>
+<p>But a skim only catches mistakes that look wrong. My first mistake didn&rsquo;t look wrong. The steps were sensible. The writing was clear. It just answered a slightly different question from the one I meant.</p>
+<p>I got lucky. The list came out short, and a short list is easy to spot. If it had been the wrong list but the right length, I would have said yes to that too. Nobody reads the terms and conditions, and most days nothing bad happens. The bad clause is the one you find out about later.</p>
+<p>And even when I did catch it, fixing it wasn&rsquo;t cheap. To know the new answers were right, I had to check them myself. Skimming didn&rsquo;t save me the reading. It only pushed it to later.</p>
+<p>I&rsquo;m not going back to reading everything. Not that I could anyway. The AI-slop is way too long to read every time. When I say yes, I&rsquo;m trusting that it understood what I wanted from what I typed. I&rsquo;m fine with that. Mistakes happen. This week I caught it before anything went out.</p>
+<p>But this mistake started in my own words, the one place I&rsquo;m worst at checking. I caught it only because the list looked wrong.</p>
+<p>So the question I keep asking myself is this: how many gaps in my words gave me an answer that looked right, so I never caught them?</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>The Story I Believed</title>
       <link>https://nachiketn.xyz/blogs/the-story-i-believed/</link>
